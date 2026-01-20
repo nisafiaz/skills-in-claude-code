@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(skill-creator)",
+      "Bash(python scripts/init_skill.py smart-cooking --path .)",
+      "Bash(pip install pyyaml)",
+      "Bash(python scripts/package_skill.py smart-cooking)",
+      "Bash(python smart-cooking/scripts/suggest_recipes.py)",
+      "Bash(python test_smart_cooking.py)",
+      "Bash(del test_smart_cooking.py)",
+      "Bash(python suggest_meal.py)",
+      "Skill(child-behavior-management)",
+      "Bash(git --version)",
+      "Bash(dir /o:d)",
+      "Bash(git init)",
+      "Bash(git add .)"
+    ]
+  }
+}

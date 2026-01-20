@@ -1,0 +1,2 @@
+> i want to create a skill for cooking as "smart cooking" by using skill creator. it will take some main ingredients
+  from the user and suggest recipies againt those ingredients.
