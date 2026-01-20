@@ -23,3 +23,4 @@ A collection of hands-on skills for students to explore and practice when learni
 | **xlsx** | Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization |
 | **child-behavior-management** | Comprehensive skill for managing and motivating children aged 4-10 years to work together, study honestly, and engage in healthy learning activities |
 | **exam-preparation** | General skill for preparing professional-level examinations with analytical and logical MCQs covering all aspects of a given topic |
+| **smart-cooking** | Smart cooking assistant that takes main ingredients from the user and suggests recipes based on those ingredients |
