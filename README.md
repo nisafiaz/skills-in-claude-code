@@ -1,4 +1,4 @@
-# Hands-on Skills
+# skills-in-claude-code
 
 A collection of hands-on skills for students to explore and practice when learning the Skills concept in Claude Code. These examples accompany **Lesson 04 of Chapter 5** in the AI Native Development book.
 
@@ -21,3 +21,5 @@ A collection of hands-on skills for students to explore and practice when learni
 | **skill-validator** | Validate any skill against production-level quality criteria. 7 weighted criteria, 0-100 scoring, actionable feedback with prioritized recommendations |
 | **theme-factory** | Toolkit for styling artifacts (slides, docs, reports, HTML) with 10 pre-set professional themes or custom on-the-fly theme generation |
 | **xlsx** | Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization |
+| **child-behavior-management** | Comprehensive skill for managing and motivating children aged 4-10 years to work together, study honestly, and engage in healthy learning activities |
+| **exam-preparation** | General skill for preparing professional-level examinations with analytical and logical MCQs covering all aspects of a given topic |
